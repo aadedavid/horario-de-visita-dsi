@@ -1,51 +1,9 @@
-# Horário de Visita
+# Horário de Visita moved
 
-São 3h33 num hospital, e alguém chama do leito 13. Jogo brasileiro de terror em 2D para Nintendo DS e DSi.
+This project now lives in **[nintendo-dsi-homebrew](https://github.com/aadedavid/nintendo-dsi-homebrew/tree/main/horario-de-visita)**, together with the other Nintendo DS and DSi projects. Download, trailer, controls and credits are there. This repository is no longer updated.
 
-<img src="telas/jogando.gif" alt="Horário de Visita em funcionamento" width="256">
+## Horário de Visita mudou de endereço
 
-**[Baixar a versão 0.9](https://github.com/aadedavid/horario-de-visita-dsi/releases/latest)** · [Ver o vídeo](video.mp4)
+Este projeto agora fica em **[nintendo-dsi-homebrew](https://github.com/aadedavid/nintendo-dsi-homebrew/blob/main/horario-de-visita/README.pt-BR.md)**, junto com os outros projetos de Nintendo DS e DSi. O download, o vídeo, os controles e os créditos estão lá. Este repositório não recebe mais atualizações.
 
-| | | | |
-|---|---|---|---|
-| ![Tela 1](telas/tela-1.png) | ![Tela 2](telas/tela-2.png) | ![Tela 3](telas/tela-3.png) | ![Tela 4](telas/tela-4.png) |
-
-> **Para 14 anos ou mais.** Tem sangue e sustos fortes, com imagem e som repentinos.
-
-- Quatro fases e quatro finais.
-- A Enfermeira não enxerga, mas ouve. Correr faz barulho.
-- No DSi, o jogo usa o microfone e as câmeras. Imagem e voz ficam na memória só durante a cena, nunca são salvas e nunca saem do console. Dá para desligar os dois no título.
-
-## Controles
-| Botão | Ação |
-|---|---|
-| Direcional | Andar em silêncio |
-| B (segurar) | Correr. Ela ouve |
-| A | Ler, pegar, abrir e se esconder |
-| Caneta | Digitar a senha, limpar a tela, girar a manivela e tocar a campainha |
-| SELECT | Ligar ou desligar o microfone, no título e na pausa |
-| Y | Ligar ou desligar as câmeras, no título e na pausa |
-| START | Pausar. Por 2 segundos, volta ao título |
-| START + SELECT por 2 segundos | Fechar o jogo |
-
-O progresso fica em `horariodevisita.sav`, na raiz do cartão.
-
-## Como abrir
-1. Baixe o arquivo `visita.nds`.
-2. No console, copie para o cartão de memória e abra pelo cartucho ou pelo TWiLight Menu++. No computador, abra no emulador melonDS.
-3. Deu problema? Conte em [Issues](https://github.com/aadedavid/horario-de-visita-dsi/issues), com o modelo do console e uma foto da tela.
-
-As telas e o vídeo foram gravados em emulador. O vídeo tem som.
-
-## Idioma
-O jogo está em português do Brasil. Precisa de uma versão em inglês? Fale com o desenvolvedor.
-
-*This game is in Brazilian Portuguese. If you need an English version, please contact the developer at [aadedavid.com](https://aadedavid.com).*
-
-## Quem fez
-**@aadedavid** ([GitHub](https://github.com/aadedavid), [aadedavid.com](https://aadedavid.com)), **@mattnozome** e **@yxmncr**. Feito com ajuda de IA (Claude, da Anthropic) no código, na arte e nos textos.
-
-## Uso
-Grátis para baixar, jogar e compartilhar sem alterações. Não pode ser vendido. O código-fonte não está publicado. Os componentes de terceiros seguem as próprias licenças, em [LICENCAS-DE-TERCEIROS.txt](LICENCAS-DE-TERCEIROS.txt).
-
-Projeto independente, feito por fãs do console. Não tem ligação com a Nintendo.
+[aadedavid.com](https://aadedavid.com)
