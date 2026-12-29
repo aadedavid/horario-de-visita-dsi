@@ -1,51 +1,50 @@
-# Horário de Visita
+# Horário de Visita (Visiting Hours)
 
-São 3h33 num hospital, e alguém chama do leito 13. Jogo brasileiro de terror em 2D para Nintendo DS e DSi.
+**English** · [Português](README.pt-BR.md)
 
-<img src="telas/jogando.gif" alt="Horário de Visita em funcionamento" width="256">
+It is 3:33 a.m. in a hospital, and someone is calling from bed 13. A Brazilian 2D horror game for Nintendo DS and DSi, free to download.
 
-**[Baixar a versão 0.9](https://github.com/aadedavid/horario-de-visita-dsi/releases/latest)** · [Ver o vídeo](video.mp4)
+<img src="telas/jogando.gif" alt="Horário de Visita running" width="256">
+
+**[Download version 0.9](https://github.com/aadedavid/horario-de-visita-dsi/releases/latest)** · [Watch the video](press/horario-de-visita-trailer.mp4) · [Page on aadedavid.com](https://aadedavid.com/en/games/horario-de-visita)
 
 | | | | |
 |---|---|---|---|
-| ![Tela 1](telas/tela-1.png) | ![Tela 2](telas/tela-2.png) | ![Tela 3](telas/tela-3.png) | ![Tela 4](telas/tela-4.png) |
+| ![Screenshot 1](telas/tela-1.png) | ![Screenshot 2](telas/tela-2.png) | ![Screenshot 3](telas/tela-3.png) | ![Screenshot 4](telas/tela-4.png) |
 
-> **Para 14 anos ou mais.** Tem sangue e sustos fortes, com imagem e som repentinos.
+> **Ages 14 and up.** Contains blood and strong jump scares, with sudden images and sounds.
 
-- Quatro fases e quatro finais.
-- A Enfermeira não enxerga, mas ouve. Correr faz barulho.
-- No DSi, o jogo usa o microfone e as câmeras. Imagem e voz ficam na memória só durante a cena, nunca são salvas e nunca saem do console. Dá para desligar os dois no título.
+> The game is in Brazilian Portuguese. There is no English version yet. If you want one, say so in [Issues](https://github.com/aadedavid/horario-de-visita-dsi/issues).
 
-## Controles
-| Botão | Ação |
+- **Four stages** and four endings.
+- **The Nurse cannot see, but she can hear:** running makes noise.
+- **Your room is part of the game:** on a DSi it uses the microphone and the cameras. Image and voice stay in memory only during the scene, are never saved and never leave the console. You can turn both off on the title screen.
+
+## Controls
+| Button | Action |
 |---|---|
-| Direcional | Andar em silêncio |
-| B (segurar) | Correr. Ela ouve |
-| A | Ler, pegar, abrir e se esconder |
-| Caneta | Digitar a senha, limpar a tela, girar a manivela e tocar a campainha |
-| SELECT | Ligar ou desligar o microfone, no título e na pausa |
-| Y | Ligar ou desligar as câmeras, no título e na pausa |
-| START | Pausar. Por 2 segundos, volta ao título |
-| START + SELECT por 2 segundos | Fechar o jogo |
+| D-pad | Walk silently |
+| B (hold) | Run. She can hear it |
+| A | Read, pick up, open and hide |
+| Stylus | Enter the code, wipe the screen, turn the crank and ring the bell |
+| SELECT | Microphone on or off, on the title and pause screens |
+| Y | Cameras on or off, on the title and pause screens |
+| START | Pause. Hold for 2 seconds to return to the title screen |
+| START + SELECT for 2 seconds | Close the game |
 
-O progresso fica em `horariodevisita.sav`, na raiz do cartão.
+Progress is saved in `horariodevisita.sav`, at the root of the SD card.
 
-## Como abrir
-1. Baixe o arquivo `visita.nds`.
-2. No console, copie para o cartão de memória e abra pelo cartucho ou pelo TWiLight Menu++. No computador, abra no emulador melonDS.
-3. Deu problema? Conte em [Issues](https://github.com/aadedavid/horario-de-visita-dsi/issues), com o modelo do console e uma foto da tela.
+## How to run it
+1. Download `visita.nds` from the [latest release](https://github.com/aadedavid/horario-de-visita-dsi/releases/latest).
+2. On a console, copy it to the SD card and open it from a flashcard or TWiLight Menu++. On a computer, open it in the melonDS emulator.
+3. Something wrong? Tell us in [Issues](https://github.com/aadedavid/horario-de-visita-dsi/issues), with your console model and a photo of the screen.
 
-As telas e o vídeo foram gravados em emulador. O vídeo tem som.
+Screenshots and video were recorded in an emulator.
 
-## Idioma
-O jogo está em português do Brasil. Precisa de uma versão em inglês? Fale com o desenvolvedor.
+## Credits
+**@aadedavid** ([GitHub](https://github.com/aadedavid), [aadedavid.com](https://aadedavid.com)), **@mattnozome** and **@yxmncr**. Made with help from AI (Claude, by Anthropic) for code, art and text.
 
-*This game is in Brazilian Portuguese. If you need an English version, please contact the developer at [aadedavid.com](https://aadedavid.com).*
+## License
+Free to download, play and share unmodified. It may not be sold. The source code is not published. Third-party components keep their own licenses, listed in [LICENCAS-DE-TERCEIROS.txt](LICENCAS-DE-TERCEIROS.txt).
 
-## Quem fez
-**@aadedavid** ([GitHub](https://github.com/aadedavid), [aadedavid.com](https://aadedavid.com)), **@mattnozome** e **@yxmncr**. Feito com ajuda de IA (Claude, da Anthropic) no código, na arte e nos textos.
-
-## Uso
-Grátis para baixar, jogar e compartilhar sem alterações. Não pode ser vendido. O código-fonte não está publicado. Os componentes de terceiros seguem as próprias licenças, em [LICENCAS-DE-TERCEIROS.txt](LICENCAS-DE-TERCEIROS.txt).
-
-Projeto independente, feito por fãs do console. Não tem ligação com a Nintendo.
+Independent project by fans of the console. Not affiliated with, endorsed by or sponsored by Nintendo.
